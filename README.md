@@ -84,9 +84,11 @@ Interactive 3D showcases created by the lab for real estate, hospitality, and au
 | **[Morvelio](https://blajeen.com.br/projects/morvelio)** · Unity | Available on Android and iOS | A story-driven mobile action roguelite inspired by the first 200 pages of an original fantasy book written by the studio’s founder. The novel’s world comes to life through a single-player campaign, exploration, and combat. Real development screenshots are available on the project page. |
 | **[Mazelio](https://blajeen.com.br/projects/mazelio)** · Unity · [App Store](https://apps.apple.com/br/app/mazelio/id6809216284) | Available on Android and iOS | A vertical tower defense game where every tower deals damage and also acts as a wall: you build the maze enemies will follow. |
 | **[Socialio](https://blajeen.com.br/projects/socialio)** · Unity | Available on Android and iOS | A top-down 2D social MMO for mobile, where players share the city of Graystones and listen to the same music broadcast at the same time. |
+| **[Erdavia Wars](https://blajeen.com.br/projects/erdavia-wars)** · Unity · [App Store](https://apps.apple.com/br/app/erdavia-wars/id6840126782) [Google Play](https://play.google.com/store/apps/details?id=br.com.erdaviawars&hl=pt_BR) | Available on Android and iOS | A real-time 1v1 tower and card game set in the world of Erdávia: defend the King of Velidor and his two watchtowers with an 8-card deck of adventurers, bosses, spells, and buildings. |
+| **[Erdavia Royale](https://blajeen.com.br/projects/erdavia-royale)** · Unity · [Google Play](https://play.google.com/store/apps/details?id=br.com.erdaviaroyale&hl=pt_BR) | Available on Android · iOS in preparation | A mobile battle royale set in the world of Erdávia, born from a Morvelio game mode: eight heroes, each with their own attack and super, a closing mist, and only one winner. |
 | **Erdavia** · Unreal Engine | In development for Steam | A story-driven fantasy game that continues the world introduced in Morvelio, with a focus on more realistic visuals using Unreal Engine and Gaea. |
 
-> Revalio, Docalio, Gramelio, Catelio, Morvelio, Mazelio, and Socialio are available on Google Play and the App Store. Erdavia is being developed for Steam; no release date has been announced.
+> Revalio, Docalio, Gramelio, Catelio, Morvelio, Mazelio, Socialio, and Erdavia Wars are available on Google Play and the App Store. Erdavia Royale is available on Google Play, with the iOS version in preparation. Erdavia is being developed for Steam; no release date has been announced.
 
 ## Blajeen Labs SaaS
 
